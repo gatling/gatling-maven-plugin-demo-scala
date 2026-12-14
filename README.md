@@ -2,7 +2,7 @@ Gatling plugin for Maven - Scala demo project
 =============================================
 
 A simple showcase of a Maven project using the Gatling plugin for Maven. Refer to the plugin documentation
-[on the Gatling website](https://docs.gatling.io/reference/integrations/build-tools/maven-plugin/) for usage.
+[on the Gatling website](https://docs.gatling.io/integrations/build-tools/maven-plugin/) for usage.
 
 This project is written in Scala, others are available for [Java](https://github.com/gatling/gatling-maven-plugin-demo-java)
 and [Kotlin](https://github.com/gatling/gatling-maven-plugin-demo-kotlin).
